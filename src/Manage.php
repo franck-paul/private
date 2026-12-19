@@ -175,7 +175,8 @@ class Manage
             ]) .
             App::backend()->page()->jsLoad('js/pwstrength.js') .
             My::cssLoad('admin.css') .
-            My::jsLoad('admin.js');
+            My::jsLoad('admin.js') .
+            App::backend()->page()->jsConfirmClose('private');
 
         $rich_editor = App::auth()->prefs()->get('interface')->get('editor');
         $rte_flag    = true;
